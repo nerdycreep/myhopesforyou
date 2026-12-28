@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>A Thousand Lanterns for 2027</title>
+<title>My Hopes For You.</title>
 <meta name="claude:search" content="An interactive New Year 2027 sky lantern experience inspired by the Yi Peng festival. Write a wish, release your lantern among hundreds of others, tap for fireworks and open a letter. Built with Three.js without photos.">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;1,500&family=Great+Vibes&family=Pinyon+Script&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -58,7 +58,7 @@ h1{font-family:'Great Vibes',cursive;font-size:clamp(40px,9vw,66px);line-height:
 <div id="veil" hidden>
 <button id="env" aria-label="A letter for you. Tap to open."><span>27</span></button>
 <div id="letter" hidden>
-<p id="dear">Dear you,</p>
+<p id="dear">Dear Keenan,</p>
 <p>You made it to the end of 2026, and that counts for something.</p>
 <p>May 2027 be gentle with you. May your steps feel lighter, your heart feel calmer, and the good things find you when you least expect them.</p>
 <p>The wish I sent into the sky for you tonight is still glowing. Don’t stop walking toward it. Happy New Year.</p>
@@ -69,7 +69,7 @@ h1{font-family:'Great Vibes',cursive;font-size:clamp(40px,9vw,66px);line-height:
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 // change the names here
-const FROM="@Gaanggers",TO="Maha";
+const FROM="Kasih",TO="Keenan";
 const $=id=>document.getElementById(id),R=Math.random,calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true});
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));
@@ -289,7 +289,7 @@ renderer.domElement.onclick=begin;
 $("sky").onclick=()=>state==="find"?catchWish(wishes.find(l=>!l.age)):tap((R()-.5)*20,cam.position.y+4+R()*8);
 $("env").onclick=()=>{
   $("dear").textContent="Dear "+TO+",";
-  $("mine").innerHTML='With love, <a href="https://t.me/Gaanggers" target="_blank" rel="noopener" style="color:inherit">'+FROM+"</a>";
+  $("mine").innerHTML='With love, <a href="https://t.me/TeIang" target="_blank" rel="noopener" style="color:inherit">'+FROM+"</a>";
   $("env").hidden=true;$("letter").hidden=false;rustle();chime();
 };
 $("again").onclick=()=>location.reload();
